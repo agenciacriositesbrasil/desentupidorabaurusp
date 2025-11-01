@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Desentupidora em Bauru (SP) - Serviços de desentupimento 24h, limpeza de fossas, hidrojateamento e soluções hidráulicas completas. Atendimento rápido e garantido.">
+    <title>Desentupidora em Bauru (SP) | Desentupimento 24h com Garantia</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f4f4f4;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-size: 2em;
+            font-weight: 700;
+        }
+
+        .phone {
+            font-size: 1.2em;
+            font-weight: 600;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(27, 94, 32, 0.85), rgba(46, 125, 50, 0.85)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%231b5e20" width="1200" height="600"/><path fill="%232e7d32" opacity="0.3" d="M0 300L50 283.3C100 266.7 200 233.3 300 216.7C400 200 500 200 600 216.7C700 233.3 800 266.7 900 283.3C1000 300 1100 300 1150 300L1200 300L1200 601L1150 601C1100 601 1000 601 900 601C800 601 700 601 600 601C500 601 400 601 300 601C200 601 100 601 50 601L0 601Z"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            color: white;
+        }
+
+        .hero p {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            color: white;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 18px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            margin: 10px;
+        }
+
+        .cta-button:hover {
+            background: #20ba5a;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+
+        .credits {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            max-width: 1200px;
+        }
+
+        .credits h3 {
+            color: #1b5e20;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .credits-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .credits-links a {
+            color: #2e7d32;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+            padding: 8px 15px;
+            background: #e8f5e9;
+            border-radius: 5px;
+        }
+
+        .credits-links a:hover {
+            color: #1b5e20;
+            background: #c8e6c9;
+        }
+
+        section {
+            background: white;
+            margin: 30px auto;
+            padding: 50px 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1b5e20;
+            font-size: 2.2em;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #2e7d32;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #2e7d32;
+            font-size: 1.6em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            text-align: justify;
+            font-size: 1.05em;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .service-card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #2e7d32;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .differentials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .differential-item {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .differential-item h4 {
+            color: #1b5e20;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .reference-links {
+            background: #e8f5e9;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .reference-links h3 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .link-block {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #2e7d32;
+            transition: all 0.3s;
+        }
+
+        .link-block:hover {
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transform: translateX(5px);
+        }
+
+        .link-block a {
+            color: #1b5e20;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+
+        .link-block a:hover {
+            color: #2e7d32;
+        }
+
+        .faq-section {
+            margin-top: 40px;
+        }
+
+        .faq-item {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #2e7d32;
+        }
+
+        .faq-item h4 {
+            color: #1b5e20;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .cta-section {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%);
+            color: white;
+            border-radius: 10px;
+            margin: 30px auto;
+        }
+
+        .cta-section h2 {
+            color: white;
+            border: none;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 1.8em;
+            }
+
+            .hero p {
+                font-size: 1.1em;
+            }
+
+            h2 {
+                font-size: 1.8em;
+            }
+
+            h3 {
+                font-size: 1.3em;
+            }
+
+            .header-content {
+                text-align: center;
+            }
+
+            .logo h1 {
+                font-size: 1.5em;
+                margin-bottom: 10px;
+            }
+
+            .credits-links {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Desentupidora em Bauru</h1>
+                </div>
+                <div class="phone">
+                    <span>📞 (14) 99765-5340</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="container">
+            <h2>Desentupimento Profissional em Bauru e Região</h2>
+            <p>Atendimento 24 horas com equipamentos modernos e garantia total</p>
+            <a href="https://wa.me/5514997655340?&text=Gostaria+de+falar+com+encanador!" class="cta-button">💬 Falar com encanador agora</a>
+        </div>
+    </div>
+
+    <div class="credits">
+        <h3>Desenvolvimento e Otimização Digital</h3>
+        <div class="credits-links">
+            <a href="https://criosites.com.br" target="_blank">Criação Sites Campinas</a>
+            <a href="https://www.fernandocoutinho.com/" target="_blank">Mentoria SEO</a>
+            <a href="https://hospedagemcampinas.com.br" target="_blank">Hospedagem de Sites em Campinas</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <section>
+            <h2>Sobre Nossa Desentupidora em Bauru</h2>
+            
+            <h3>Nossa Missão</h3>
+            <p>Nossa desentupidora tem como missão fornecer soluções rápidas, eficientes e definitivas para todos os tipos de entupimentos e problemas de esgoto em Bauru e região. Trabalhamos com equipamentos de última geração e técnicas modernas para resolver desde entupimentos simples até os casos mais complexos, sempre priorizando a satisfação total de nossos clientes. Entendemos que problemas de entupimento causam grande transtorno e inconveniente, por isso agimos com máxima agilidade e profissionalismo para restaurar o funcionamento normal das instalações o mais rápido possível.</p>
+
+            <h3>Nossa Visão</h3>
+            <p>Ser reconhecida como a desentupidora mais confiável e tecnologicamente avançada de Bauru e região, destacando-se pela rapidez no atendimento, eficiência na solução de problemas, uso de tecnologia de ponta e compromisso inabalável com a satisfação do cliente. Buscamos constantemente investir em novos equipamentos, capacitar nossa equipe e aprimorar nossos processos para oferecer sempre o serviço mais qualificado do mercado, tornando-nos a primeira escolha quando o assunto é desentupimento e limpeza de sistemas de esgoto.</p>
+
+            <h3>Nossos Valores</h3>
+            <p>Agilidade e eficiência em todos os atendimentos, especialmente em emergências; transparência total nos diagnósticos e orçamentos apresentados; compromisso absoluto com a qualidade técnica e durabilidade das soluções; respeito ao cliente, ao meio ambiente e aos prazos combinados; investimento contínuo em tecnologia e equipamentos modernos; capacitação permanente de nossa equipe técnica; responsabilidade no descarte de resíduos conforme normas ambientais; honestidade na avaliação dos problemas sem criar necessidades inexistentes; disponibilidade real 24 horas para emergências; garantia de todos os serviços executados demonstrando confiança em nosso trabalho.</p>
+
+            <h3>Localização e Área de Atuação</h3>
+            <p>Estrategicamente localizada em Bauru, nossa desentupidora atende toda a cidade e região com eficiência incomparável. Nossa cobertura abrange Bauru e cidades vizinhas, garantindo atendimento rápido em qualquer situação de emergência. Mantemos equipes móveis estrategicamente posicionadas para reduzir ao máximo o tempo de deslocamento até o local do problema. Nossa estrutura operacional permite que cheguemos rapidamente a residências, comércios e indústrias, mesmo em horários noturnos, finais de semana e feriados. A localização privilegiada de nossa base e a distribuição inteligente de nossas equipes asseguram que você terá atendimento ágil exatamente quando mais precisa, minimizando transtornos e possíveis danos causados por entupimentos.</p>
+
+            <h3>Referências e Serviços Especializados</h3>
+            <p>Como <a href="https://encanador.dev.br/" target="_blank" style="color: #2e7d32; font-weight: 600; text-decoration: none; border-bottom: 2px solid #2e7d32;">Encanador em Bauru</a>, oferecemos soluções completas para todas as necessidades hidráulicas da região. Nossa expertise abrange desde serviços básicos até os mais complexos, sempre com profissionalismo e qualidade garantida.</p>
+
+            <p>Atuamos como <a href="https://encanador.dev.br/encanador-residencial-em-bauru/" target="_blank" style="color: #2e7d32; font-weight: 600; text-decoration: none; border-bottom: 2px solid #2e7d32;">Encanador Residencial em Bauru</a>, atendendo famílias e residências com serviços personalizados que garantem conforto, segurança e tranquilidade para seu lar. Entendemos as particularidades de cada residência e oferecemos soluções sob medida.</p>
+
+            <p>Somos especializados como <a href="https://encanador.dev.br/encanador-para-desentupimento-em-bauru/" target="_blank" style="color: #2e7d32; font-weight: 600; text-decoration: none; border-bottom: 2px solid #2e7d32;">Encanador para Desentupimento em Bauru</a>, utilizando equipamentos modernos e técnicas avançadas para resolver entupimentos de qualquer natureza e complexidade, desde os mais simples até os casos mais severos e desafiadores.</p>
+        </section>
+
+        <section>
+            <h2>Serviços Especializados de Desentupimento</h2>
+            
+            <h3>Desentupimento Residencial</h3>
+            <p>Oferecemos soluções completas de desentupimento para residências, resolvendo problemas que afetam o conforto e a higiene do seu lar. Nossa equipe especializada utiliza as técnicas mais adequadas para cada tipo de entupimento, sempre preservando suas instalações.</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <h4>Desentupimento de Pias e Ralos</h4>
+                    <p>Desentupimento de pias de cozinha, banheiro, área de serviço e lavabo, além de ralos de box, áreas externas e garagens. Utilizamos equipamentos específicos como cabos flexíveis, máquinas rotativas e produtos desincrustantes profissionais que removem gordura, sabão, resíduos alimentares e outros materiais que causam obstruções. Solucionamos o problema sem danificar tubulações e sifões, restaurando o fluxo normal da água rapidamente.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Desentupimento de Vasos Sanitários</h4>
+                    <p>Especialistas em desentupimento de vasos sanitários com qualquer tipo de obstrução: papel higiênico, objetos acidentalmente descartados, acúmulo de dejetos ou problemas na tubulação. Utilizamos técnicas manuais, máquinas específicas e quando necessário realizamos inspeção com câmera para identificar a causa exata do entupimento. Resolvemos o problema sem quebras desnecessárias e com total higienização do local.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Desentupimento de Colunas e Tubulações</h4>
+                    <p>Desobstrução de colunas de esgoto, tubulações principais e ramais secundários que atendem toda a residência. Problemas em colunas geralmente afetam múltiplos pontos da casa e exigem equipamentos mais robustos. Utilizamos máquinas desentupidoras de alta potência, cabos longos e quando necessário hidrojateamento para remover completamente as obstruções e restaurar o fluxo adequado do esgoto.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Limpeza de Caixas de Gordura</h4>
+                    <p>Limpeza completa e desobstrução de caixas de gordura residenciais, essenciais para o funcionamento adequado do sistema de esgoto da cozinha. Removemos todo o acúmulo de gordura solidificada, resíduos alimentares e outros materiais que causam entupimentos frequentes. Realizamos a limpeza profunda com equipamentos adequados e quando necessário fazemos manutenção ou substituição de componentes danificados da caixa de gordura.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Desentupimento de Calhas e Canaletas</h4>
+                    <p>Desobstrução de calhas, canaletas de escoamento de água da chuva e ralos externos que frequentemente entopem com folhas, galhos, terra e outros detritos. Calhas entupidas causam infiltrações, danos à estrutura e podem gerar problemas graves. Realizamos limpeza completa, desobstrução de tubulações de descida e verificação de todo o sistema de captação e escoamento de águas pluviais.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Inspeção com Câmera</h4>
+                    <p>Utilizamos câmeras de inspeção de alta resolução para diagnóstico preciso de problemas em tubulações. A câmera permite visualizar o interior dos canos, identificando exatamente a localização e natureza do entupimento, presença de raízes, quebras, desníveis ou qualquer outro problema. Este serviço evita quebras desnecessárias e permite solução mais eficiente e econômica.</p>
+                </div>
+            </div>
+
+            <a href="https://wa.me/5514997655340?&text=Gostaria+de+falar+com+encanador!" class="cta-button" style="display: block; text-align: center; margin: 30px auto; max-width: 400px;">💬 Falar com encanador agora</a>
+
+            <h3>Desentupimento Comercial</h3>
+            <p>Estabelecimentos comerciais não podem parar por problemas de entupimento. Nossa desentupidora oferece atendimento prioritário para comércios, restaurantes, hotéis, academias, clínicas, escritórios e qualquer tipo de estabelecimento comercial que necessite solução rápida e eficiente.</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <h4>Desentupimento para Restaurantes</h4>
+                    <p>Serviço especializado para restaurantes, bares, lanchonetes e estabelecimentos gastronômicos que lidam com grande volume de gordura e resíduos alimentares. Desentupimento de pias industriais, ralos de cozinha, caixas de gordura de grande porte e sistemas de esgoto completos. Trabalhamos em horários flexíveis para não interferir no funcionamento do estabelecimento, incluindo madrugadas quando necessário.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Manutenção Preventiva Comercial</h4>
+                    <p>Contratos de manutenção preventiva para evitar entupimentos e paradas inesperadas. Realizamos limpezas periódicas programadas de caixas de gordura, inspeções regulares em sistemas de esgoto, limpeza de ralos e tubulações antes que problemas ocorram. Manutenção preventiva reduz drasticamente emergências, evita prejuízos com paralisações e prolonga a vida útil das instalações.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Desentupimento de Edifícios Comerciais</h4>
+                    <p>Atendimento especializado para edifícios comerciais, shopping centers e condomínios empresariais. Desobstrução de colunas coletivas de esgoto, sistemas centralizados, tubulações principais e ramais que atendem múltiplos estabelecimentos. Contamos com equipamentos de grande porte capazes de resolver problemas complexos em sistemas de grande dimensão.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Hidrojateamento de Alta Pressão</h4>
+                    <p>Limpeza profunda de tubulações comerciais através de hidrojateamento de alta pressão, técnica mais eficiente para remoção completa de gordura incrustada, resíduos solidificados e obstruções severas. O jato de água em alta pressão limpa completamente as paredes internas dos canos, restaurando o diâmetro original da tubulação e prevenindo entupimentos futuros por muito mais tempo.</p>
+                </div>
+            </div>
+
+            <h3>Desentupimento Industrial</h3>
+            <p>Indústrias possuem sistemas de esgoto e efluentes complexos que exigem conhecimento técnico especializado e equipamentos de grande porte. Nossa desentupidora está preparada para atender demandas industriais dos mais diversos segmentos em Bauru e região.</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <h4>Desentupimento de Sistemas Industriais</h4>
+                    <p>Desobstrução de tubulações industriais de grande diâmetro, sistemas de coleta de efluentes, redes de esgoto industrial, caixas separadoras, poços de visita e toda infraestrutura de esgoto de parques industriais. Utilizamos equipamentos robustos capazes de trabalhar em tubulações de 100mm até 600mm ou mais, removendo obstruções severas e acúmulos de resíduos específicos de processos industriais.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Limpeza de Fossas e Sumidouros</h4>
+                    <p>Limpeza completa, esgotamento e desobstrução de fossas sépticas, sumidouros e sistemas de tratamento de efluentes industriais. Utilizamos caminhões limpa-fossa equipados com bombas de alta potência para sucção de todo o material acumulado. Realizamos também manutenção corretiva quando há problemas estruturais nas fossas e sumidouros, garantindo funcionamento adequado do sistema.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Limpeza de Caixas Separadoras</h4>
+                    <p>Limpeza e desobstrução de caixas separadoras de água e óleo (SAO), caixas de areia, decantadores e outros dispositivos de tratamento preliminar de efluentes industriais. Removemos todo o material acumulado seguindo protocolos ambientais corretos, com descarte adequado dos resíduos conforme legislação vigente. Serviço essencial para manter conformidade ambiental e licenciamento operacional.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Emergências Industriais 24h</h4>
+                    <p>Atendimento emergencial prioritário para indústrias que não podem parar produção por problemas de entupimento. Equipes especializadas disponíveis 24 horas com equipamentos de grande porte para resolver rapidamente qualquer situação crítica. Entendemos que paradas não programadas geram prejuízos significativos, por isso agimos com máxima urgência e eficiência em emergências industriais.</p>
+                </div>
+            </div>
+
+            <h3>Serviços Especializados Complementares</h3>
+            
+            <h4>Hidrojateamento de Tubulações</h4>
+            <p>Técnica mais avançada e eficiente para limpeza completa de tubulações, utilizando jatos de água em alta pressão (até 5000 PSI) que removem totalmente incrustações, gordura solidificada, raízes, resíduos minerais e qualquer tipo de obstrução. O hidrojateamento não apenas desentope mas também limpa profundamente as paredes internas dos canos, devolvendo o diâmetro original da tubulação e prevenindo novos entupimentos por período muito maior que métodos convencionais. Indicado para casos crônicos de entupimento recorrente.</p>
+
+            <h4>Remoção de Raízes em Tubulações</h4>
+            <p>Problema comum em imóveis com árvores próximas às tubulações de esgoto. Raízes penetram nas junções dos canos em busca de água e nutrientes, causando entupimentos graves e recorrentes. Utilizamos equipamentos específicos com lâminas cortantes para remoção das raízes invasoras, seguido de hidrojateamento para limpeza completa. Em casos severos, recomendamos reparo ou substituição do trecho afetado para solução definitiva.</p>
+
+            <h4>Desobstrução com Máquinas Rotativas</h4>
+            <p>Utilizamos máquinas desentupidoras elétricas profissionais com cabos flexíveis de diversos diâmetros e comprimentos, equipados com ponteiras específicas para cada tipo de obstrução. As máquinas rotativas permitem alcançar grandes distâncias dentro das tubulações, rompendo obstruções sólidas e removendo materiais compactados. Técnica segura e eficiente que preserva a integridade das tubulações.</p>
+
+            <h4>Limpeza de Poços de Visita e Galerias</h4>
+            <p>Limpeza e desobstrução de poços de visita (PVs), caixas de inspeção, galerias de águas pluviais e sistemas subterrâneos de drenagem. Utilizamos equipamentos de grande porte incluindo caminhões combinados com jato e sucção simultâneos para remoção de lodo, areia, entulho e quaisquer materiais acumulados. Serviço essencial para manutenção de sistemas coletivos em condomínios, indústrias e estabelecimentos de grande porte.</p>
+        </section>
+
+        <a href="https://wa.me/5514997655340?&text=Gostaria+de+falar+com+encanador!" class="cta-button" style="display: block; text-align: center; margin: 30px auto; max-width: 400px;">💬 Falar com encanador agora</a>
+
+        <section>
+            <h2>Diferenciais de Nossa Desentupidora</h2>
+            <p>O que nos torna a melhor escolha em serviços de desentupimento em Bauru:</p>
+
+            <div class="differentials">
+                <div class="differential-item">
+                    <h4>⚡ Atendimento 24 Horas</h4>
+                    <p>Entupimentos graves não esperam horário comercial. Estamos disponíveis 24 horas por dia, 7 dias por semana, incluindo finais de semana, feriados e madrugadas para atender emergências.</p>
+                </div>
+
+                <div class="differential-item">
+                    <h4>🚀 Rapidez Incomparável</h4>
+                    <p>Equipes móveis estrategicamente distribuídas garantem chegada rápida ao local. Em emergências críticas, priorizamos atendimento imediato para evitar danos maiores e transtornos prolongados.</p>
+                </div>
+
+                <div class="differential-item">
+                    <h4>🔧 Equipamentos Modernos</h4>
+                    <p>Investimento constante em tecnologia: hidrojateadoras de alta pressão, máquinas rotativas profissionais, câmeras de inspeção HD, caminhões limpa-fossa e ferramentas especializadas de última geração.</p>
+                </div>
+
+                <div class="differential-item">
+                    <h4>👨‍🔧 Equipe Especializada</h4>
+                    <p>Profissionais experientes e treinados especificamente em técnicas de desentupimento. Capacitação contínua em novos equipamentos, métodos e tecnologias do setor de desentupimento e limpeza.</p>
+                </div>
+
+                <div class="differential-item">
+                    <h4>✅ Garantia Total</h4>
+                    <p>Todos os serviços executados possuem garantia, demonstrando absoluta confiança na qualidade e eficiência de nosso trabalho. Se o problema retornar no período de garantia, voltamos sem custo adicional.</p>
+                </div>
+
+                <div class="differential-item">
+                    <h4>💰 Preço Justo</h4>
+                    <p>Orçamentos transparentes e detalhados sem surpresas. Oferecemos excelente relação custo-benefício com preços competitivos e justos, sempre priorizando qualidade e eficiência sobre quantidade.</p>
+                </div>
+
+                <div class="differential-item">
+                    <h4>🎯 Diagnóstico Preciso</h4>
+                    <p>Avaliação técnica completa antes de iniciar qualquer serviço. Identificamos a causa raiz do entupimento para aplicar a solução mais adequada, evitando retrabalhos e garantindo resultado definitivo.</p>
+                </div>
+
+                <div class="differential-item">
+                    <h4>🌱 Responsabilidade Ambiental</h4>
+                    <p>Descarte correto de resíduos conforme legislação ambiental. Utilizamos produtos biodegradáveis quando possível e adotamos práticas sustentáveis em todos os nossos serviços.</p>
+                </div>
+
+                <div class="differential-item">
+                    <h4>🧼 Limpeza e Higienização</h4>
+                    <p>Após cada serviço, realizamos limpeza completa do local trabalhado. Higienização adequada de áreas afetadas, garantindo que o ambiente fique limpo e livre de odores desagradáveis.</p>
+                </div>
+
+                <div class="differential-item">
+                    <h4>📱 Facilidade de Contato</h4>
+                    <p>Atendimento ágil via WhatsApp, telefone e outros canais. Resposta rápida para solicitações, orçamentos e esclarecimento de dúvidas, com comunicação clara e profissional.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="reference-links">
+                <h3>Conheça Nossos Serviços Especializados</h3>
+                
+                <div class="link-block">
+                    <a href="https://encanador.dev.br/" target="_blank">🔧 Encanador em Bauru</a>
+                    <p>Acesse nossa página principal e conheça todos os serviços hidráulicos profissionais disponíveis em Bauru e região.</p>
+                </div>
+
+                <div class="link-block">
+                    <a href="https://encanador.dev.br/encanador-residencial-em-bauru/" target="_blank">🏠 Encanador Residencial em Bauru</a>
+                    <p>Soluções hidráulicas completas para sua residência: instalação, manutenção, reparos e emergências domésticas.</p>
+                </div>
+
+                <div class="link-block">
+                    <a href="https://encanador.dev.br/encanador-para-desentupimento-em-bauru/" target="_blank">🚰 Encanador para Desentupimento em Bauru</a>
+                    <p>Especialistas em desentupimento de todos os tipos: pias, ralos, vasos sanitários, esgotos e caixas de gordura.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-section">
+                <div class="faq-item">
+                    <h4>1. Vocês atendem emergências de desentupimento em finais de semana e feriados?</h4>
+                    <p>Sim! Nossa desentupidora funciona 24 horas por dia, 7 dias por semana, incluindo todos os finais de semana, feriados, madrugadas e datas especiais. Entupimentos não escolhem hora para acontecer, e nossa equipe está sempre pronta para atender você em qualquer situação de emergência, garantindo solução rápida quando mais precisa.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>2. Qual o prazo para atendimento em casos de emergência?</h4>
+                    <p>Em situações emergenciais, nosso tempo médio de chegada ao local é de 1 a 2 horas, dependendo da localização específica em Bauru e região. Priorizamos casos urgentes como entupimentos severos que causam transbordamento, riscos à saúde ou que paralisam completamente o funcionamento de banheiros e cozinhas. Nossa frota estrategicamente posicionada garante agilidade máxima no atendimento.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>3. Como é feito o orçamento? Cobram visita para avaliação?</h4>
+                    <p>Realizamos avaliação técnica no local para diagnóstico preciso do problema e apresentamos orçamento detalhado antes de iniciar qualquer trabalho. O orçamento é transparente, especificando tipo de serviço, equipamentos utilizados e prazo de execução. Você só autoriza o serviço após concordar com todos os termos e valores apresentados, sem surpresas ou custos ocultos.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>4. Os serviços de desentupimento possuem garantia?</h4>
+                    <p>Sim! Todos os nossos serviços de desentupimento possuem garantia que varia conforme o tipo de trabalho executado e a técnica utilizada. A garantia cobre reincidência do mesmo problema no período especificado. Se o entupimento retornar dentro do prazo de garantia, retornamos ao local e refazemos o serviço sem custos adicionais, demonstrando nossa confiança na qualidade do trabalho.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>5. Qual a diferença entre desentupimento comum e hidrojateamento?</h4>
+                    <p>O desentupimento comum utiliza cabos flexíveis e máquinas rotativas que perfuram e rompem a obstrução, liberando o fluxo. Já o hidrojateamento utiliza jatos de água em altíssima pressão que não apenas desobstruem mas também limpam completamente as paredes internas da tubulação, removendo gordura incrustada e resíduos aderidos. O hidrojateamento é mais eficiente e duradouro, sendo recomendado para casos crônicos de entupimento recorrente ou tubulações muito sujas.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>6. Atendem apenas Bauru ou também cidades vizinhas?</h4>
+                    <p>Atendemos Bauru e toda a região circunvizinha com a mesma qualidade e agilidade. Nossa base operacional estratégica e equipes móveis permitem cobertura ampla em cidades próximas. Entre em contato informando sua localização específica para confirmarmos disponibilidade e tempo estimado de chegada. Mesmo em cidades vizinhas, mantemos compromisso com rapidez no atendimento emergencial.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>7. Quais formas de pagamento vocês aceitam?</h4>
+                    <p>Trabalhamos com múltiplas formas de pagamento para sua comodidade: dinheiro, PIX (com desconto especial), cartões de débito e crédito das principais bandeiras (com possibilidade de parcelamento conforme o valor do serviço), e transferência bancária. Para serviços de maior valor ou contratos de manutenção, oferecemos condições especiais de pagamento. Consulte-nos sobre as melhores opções.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>8. É possível fazer contrato de manutenção preventiva para evitar entupimentos?</h4>
+                    <p>Sim! Oferecemos contratos personalizados de manutenção preventiva tanto para residências quanto para estabelecimentos comerciais e indústrias. A manutenção preventiva inclui limpezas periódicas programadas de caixas de gordura, inspeções regulares em sistemas de esgoto, limpeza de ralos e tubulações antes que entupimentos ocorram. Essa prática evita emergências, reduz custos a longo prazo e prolonga significativamente a vida útil das instalações.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>9. Vocês emitem nota fiscal dos serviços prestados?</h4>
+                    <p>Sim, emitimos nota fiscal de todos os serviços executados, garantindo total formalidade e transparência nas relações comerciais. A nota fiscal permite que empresas, condomínios e estabelecimentos comerciais façam a devida contabilização dos gastos com serviços de desentupimento e manutenção, além de servir como comprovante para garantia do serviço prestado.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>10. Como posso solicitar atendimento ou tirar dúvidas sobre desentupimento?</h4>
+                    <p>É muito fácil entrar em contato conosco! Utilize o botão "Falar com encanador agora" disponível nesta página para contato direto via WhatsApp, ou ligue para (14) 99765-5340. Nossa equipe de atendimento responde rapidamente, esclarece todas as dúvidas, fornece orientações preliminares e agenda visitas técnicas conforme sua necessidade e urgência. Estamos sempre disponíveis para ajudar você!</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="cta-section">
+            <div class="container">
+                <h2>Precisando de Desentupimento Rápido e Eficiente?</h2>
+                <p style="font-size: 1.2em; margin-bottom: 30px;">Nossa desentupidora está pronta para atender você com máxima agilidade, equipamentos modernos e garantia total. Não deixe um entupimento se transformar em problema maior. Entre em contato agora mesmo e receba atendimento especializado!</p>
+                <p style="font-size: 1.1em; margin-bottom: 30px;">Seja para uma emergência urgente de entupimento, um orçamento sem compromisso ou para contratar manutenção preventiva, estamos à disposição 24 horas por dia. Nossa equipe experiente utiliza as técnicas mais modernas e oferece soluções definitivas para entupimentos de qualquer natureza e complexidade.</p>
+                <p style="font-size: 1.3em; font-weight: 600; margin-bottom: 20px;">📞 Ligue agora: (14) 99765-5340</p>
+                <a href="https://wa.me/5514997655340?&text=Gostaria+de+falar+com+encanador!" class="cta-button">💬 Falar com encanador agora</a>
+                <p style="margin-top: 30px; font-size: 1.1em;">Agradecemos pela confiança depositada em nosso trabalho. Nossa desentupidora é sinônimo de qualidade, rapidez, eficiência e compromisso absoluto com a satisfação de nossos clientes. Estamos há anos servindo Bauru e região com excelência, construindo nossa reputação sólida através de serviços impecavelmente executados e clientes plenamente satisfeitos.</p>
+                <p style="font-size: 1.1em; margin-top: 20px;"><strong>Conte conosco para resolver qualquer problema de entupimento em seu imóvel!</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p><strong>Desentupidora em Bauru (SP)</strong></p>
+            <p>📍 Atendendo Bauru e Região</p>
+            <p>📞 Telefone/WhatsApp: (14) 99765-5340</p>
+            <p>⏰ Atendimento 24 horas - 7 dias por semana</p>
+            <p style="margin-top: 20px; font-size: 0.9em;">Desentupimento Profissional | Residencial | Comercial | Industrial</p>
+            <p style="margin-top: 15px; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.3);">
+                &copy; 2025 Desentupidora em Bauru - Todos os direitos reservados
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animação de entrada dos elementos ao scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, .service-card, .differential-item, .faq-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
